@@ -158,3 +158,75 @@ The format follows the
   uncertainty, evaluator validity, retrieval failure, or recovery changes the decision.
 - **What this does not prove:** Completing the route does not certify production
   readiness or learner competence.
+
+## 9. Make the capstone an integrated decision contract
+
+- **Problem:** A learner can complete statistics, judge, retrieval, and recovery
+  exercises independently without demonstrating how those evidence types interact
+  in one release decision.
+- **Decision:** Add one synthetic capstone scenario with a report contract,
+  evidence map, negative-control requirement, and reviewer rubric.
+- **Instead of:** Building another evaluator or copying the implementation and
+  fixtures from the canonical repositories into this portal.
+- **Why:** The transferable skill is deciding what the evidence supports and
+  stating what it does not prove. Keeping the implementations in their owning
+  repositories avoids source drift while giving the learner one coherent case.
+- **Implementation:** `CAPSTONE.md` defines the Atlas scenario, required report
+  sections, evidence boundaries, and feedback prompts. The learning path links to it
+  as Stage 6.
+- **Verification:** A reviewer can check that the report separates task outcome,
+  execution reliability, evidence completeness, claim support, uncertainty, judge
+  validity, retrieval failure, and recovery evidence.
+- **Costs if wrong:** The capstone could become a score-collection exercise or
+  imply that synthetic evidence is production approval.
+- **What this does not prove:** Completing the capstone does not certify a learner,
+  validate a live provider, or authorize a production release.
+
+## 10. Include a completed synthetic report
+
+- **Problem:** A report contract can still feel abstract to a learner who has
+  never seen uncertainty, evaluator validity, retrieval failure, and recovery
+  evidence combined in one decision.
+- **Decision:** Include one completed synthetic Atlas report that demonstrates a
+  bounded hold decision.
+- **Instead of:** Publishing real provider results, copying private study data, or
+  presenting a worked example as a universal answer key.
+- **Why:** A concrete report makes the reasoning visible while explicit synthetic
+  labeling prevents the example from being mistaken for benchmark evidence.
+- **Implementation:** `examples/atlas-capstone-sample.md` covers the same sections
+  required by `CAPSTONE.md`, including negative controls, relative cost units,
+  judge suitability, recovery evidence, limitations, and the final recommendation.
+- **Verification:** The sample states its synthetic boundary at the top and in
+  its final claim; every conclusion is tied to a declared evidence dimension.
+- **Costs if wrong:** Learners may copy the sample's numbers or recommendation
+  instead of learning to inspect their own evidence.
+- **What this does not prove:** The sample does not validate Atlas, a model,
+  a provider, a production workflow, or a learner's competence.
+## 11. Add a public-evidence capstone without creating a composite score
+
+- **Problem:** The synthetic Atlas example teaches report structure, but learners
+  also need to see how to use real published evidence without overclaiming or
+  merging incompatible denominators.
+- **Decision:** Add one claim-bounded capstone that cites the public Harbor study
+  and LLM Eval Validity results, while treating ESAC-Bench and the RAG lab as
+  synthetic controls rather than live scores.
+- **Instead of:** Presenting a portfolio result as a universal model ranking,
+  copying raw provider artifacts, or collapsing task outcome, execution
+  reliability, evidence completeness, judge validity, and recovery safety into
+  one number.
+- **Why:** A senior evaluation engineer must be able to connect evidence across
+  repositories while preserving each study's unit of analysis, denominator,
+  protocol, and limitation.
+- **Implementation:** `examples/public-evidence-capstone.md` reports the
+  matched Harbor cohorts, sample-size and judge-calibration limits, RAG
+  negative controls, ESAC-Bench recovery controls, and a hold recommendation.
+- **Verification:** Every real result links to its canonical public source; every
+  synthetic result is labeled; unsupported dimensions are marked not established;
+  no raw trajectory, credential, prompt, provider response, or private content
+  is added.
+- **Costs if wrong:** A learner may mistake a well-connected portfolio for a
+  single benchmark, repeat an unsupported leaderboard claim, or treat synthetic
+  controls as production evidence.
+- **What this does not prove:** The report does not establish production
+  readiness, provider superiority, long-horizon reliability, or learner
+  competence.
