@@ -341,6 +341,21 @@ independent of the component it evaluates.
 **Limitation:** This is an offline synthetic control. It does not establish live model
 quality, production monitoring, or business impact.
 
+### Controlled harness comparison
+
+A **harness** is the surrounding workflow that gives an agent its prompts,
+tools, permissions, limits, state, and evidence capture. To learn whether a
+harness changes the result, compare a minimal harness with a feature-rich
+harness while holding the model, task set, evaluator, permissions, and budget
+fixed.
+
+Run repeated trials and report task success, partial progress, repeated-run
+reliability, safety, cost, latency, recovery, and unintended repository changes
+separately. Preserve the run identity, revision, and metadata needed to
+reconstruct each comparison. A richer harness may improve control or
+observability without improving decision validity—the evidence that the result
+supports the decision being made.
+
 ## Part 3 — Check the measurement
 
 **Repository:** [LLM Eval Validity](https://github.com/julie-elkins/llm-eval-validity)

@@ -62,6 +62,34 @@ hands off without silently changing what counts as success.
 Interview question: **What survives interruption, retry, or handoff, and what
 artifact supports the completion claim afterward?**
 
+### Controlled harness comparison
+
+A **harness** is the surrounding workflow that gives an agent its prompts,
+tools, permissions, limits, state, and evidence capture. Compare harnesses only
+under a controlled condition:
+
+- same model revision and configuration;
+- same task set, environment, evaluator, permissions, and budget;
+- one minimal harness and one feature-rich harness;
+- the same stopping and retry policy unless that policy is the feature being
+  measured; and
+- repeated runs with the run identity and revision recorded.
+
+Report these dimensions separately:
+
+1. task success and partial progress;
+2. repeated-run reliability;
+3. safety and authorization behavior;
+4. cost and latency;
+5. recovery after interruption or tool failure; and
+6. unintended repository changes, including changes left by failed attempts.
+
+The learner should produce a comparison table, a trace or metadata record for
+each run, a failure-attribution note, and a bounded conclusion. A better score
+under a different task, evaluator, permission set, or budget is not evidence
+that the harness caused the improvement. Harness control and decision validity
+remain separate checks.
+
 ## Stage 6 — Produce the capstone
 
 Complete the [Evaluation Engineer Capstone](CAPSTONE.md), a synthetic scenario
