@@ -230,3 +230,29 @@ The format follows the
 - **What this does not prove:** The report does not establish production
   readiness, provider superiority, long-horizon reliability, or learner
   competence.
+
+## 12. Put full guidance in the Trainer Hub and keep the learner portal curated
+
+- **Problem:** Trainers need a complete place to find design guides and teaching
+  strategies, while learners need a focused route with actions and checkpoints.
+- **Decision:** Use the public Trainer Hub as the trainer-facing catalog. Keep
+  the full content in `agent-systems-design-guide` and `ai-teaching-strategies`;
+  keep this repository responsible for learner sequence, exercises, and
+  learner-facing handoffs.
+- **Instead of:** Copying the full design guides and strategy cards into the
+  learner portal or treating the hub as a second implementation repository.
+- **Why:** Separate audiences need different navigation, but duplicated guidance
+  drifts and makes it unclear which file a trainer or learner should trust.
+  A catalog can point to the authoritative source without widening the
+  learner route beyond what its checkpoints support.
+- **Implementation:** The Trainer Hub labels the canonical trainer sources;
+  this README links facilitators to that catalog and keeps the learner route
+  focused on sequence and observable work.
+- **Verification:** A reviewer can start from either audience's entry point,
+  reach the same owning repositories, and distinguish trainer preparation from
+  learner execution.
+- **Costs if wrong:** Trainers may miss a learner-facing checkpoint, or learners
+  may open more preparation material than they need. The route remains
+  recoverable because the content is linked rather than duplicated.
+- **What this does not prove:** A hub listing or completed learner route does
+  not prove trainer readiness, learner competence, or production approval.

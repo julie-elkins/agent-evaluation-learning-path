@@ -104,6 +104,12 @@ the audience entry point, demonstrate a positive and degraded workflow, assess
 learner evidence, calibrate delivery, and interpret adoption signals without
 turning views or completion clicks into learning claims.
 
+For facilitators, use the [Trainer Resource Hub](https://julie-elkins.github.io/trainer-hub.html)
+as the catalog for the full design guides, strategy cards, delivery checklists,
+and preparation resources. The hub points to the owning repositories; this
+learner portal stays a curated route with learner-facing actions and checkpoints
+instead of becoming a second copy of the trainer guidance.
+
 ### New learner: the shortest route
 
 If you are new to AI systems, use this sequence:
@@ -127,6 +133,15 @@ learner to name the decision, failure cost, and evidence they expect to inspect.
 Use that response to choose the minimum route and one optional depth branch.
 This diagnostic improves discoverability; it does not score the learner or
 predict completion.
+
+### Facilitator handoff
+
+Use the [Trainer Resource Hub](https://julie-elkins.github.io/trainer-hub.html)
+when you need to prepare or adapt delivery. Use this portal when you need to
+sequence learner work. The [AI Teaching Strategies](https://github.com/julie-elkins/ai-teaching-strategies)
+repository and [Agent Systems Design Guide](https://github.com/julie-elkins/agent-systems-design-guide)
+remain the canonical content sources; the hub is the trainer-facing catalog,
+and this repository owns the learner route.
 
 ### Recent research reading
 
