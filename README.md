@@ -79,6 +79,9 @@ the statistics lab, human-grounded judge calibration, RAG failure decomposition,
 ESAC-Bench recovery evidence, and a final bounded decision report.
 The [Evaluation Engineer Capstone](CAPSTONE.md) provides the synthetic scenario,
 evidence map, report contract, and reviewer rubric for that final decision.
+The [Customer-Proxy Build and Defense](CUSTOMER_PROXY_BUILD_AND_DEFENSE.md)
+extension adds a fictional stakeholder brief, change request, build evidence,
+and final defense without requiring live customer access.
 
 ### Why the path is structured this way
 
