@@ -111,6 +111,12 @@ containing:
 The capstone is not a score dump. It is a decision record: a short explanation
 of what the evidence supports and what remains unresolved.
 
+For a stakeholder-facing build exercise, use the
+[Customer-Proxy Build and Defense](CUSTOMER_PROXY_BUILD_AND_DEFENSE.md)
+extension. It adds a synthetic customer brief, an ambiguous requirement, a
+change request, a review boundary, and a final defense memo. This is a
+capstone extension, not a production simulation or a claim of customer impact.
+
 ## Learner safety boundary
 
 The required path is offline or synthetic. Do not add credentials, private prompts,
