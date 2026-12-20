@@ -255,3 +255,25 @@ The format follows the
   recoverable because the content is linked rather than duplicated.
 - **What this does not prove:** A hub listing or completed learner route does
   not prove trainer readiness, learner competence, or production approval.
+
+## 13. Add a beginner front door for research and evaluation work
+
+- **Problem:** The existing path teaches advanced evaluation judgment well, but a complete beginner still has to infer how research engineers and evaluation engineers approach the work, how to practise it, and how to discuss it in an interview.
+- **Decision:** Add `RESEARCH_EVALUATION_FOUNDATIONS.md` as the first learner-facing route before the technical path.
+- **Instead of:** Sending a new learner directly to the 48-lesson evaluation course, the broad systems foundations, or the advanced capstone.
+- **Why:** A beginner needs role context, a small protocol, a first case set, a benchmark audit, evidence analysis, and a defensible memo before the advanced repositories become useful.
+- **Implementation:** The guide uses the existing emoji learning language, adds interview tips throughout, distinguishes research questions from evaluation decisions, and hands off to the existing evaluation-engineer path.
+- **Verification:** A learner can complete the guide with public or synthetic data and produce the listed artifacts without provider credentials.
+- **Costs if wrong:** The guide adds another entry point and could create route ambiguity if the portfolio does not identify it as the beginner front door.
+- **What this does not prove:** Completing the guide does not establish production experience, live model quality, or employment readiness.
+
+## 14. Teach learners to attack the measurement
+
+- **Problem:** Benchmark contamination, negative controls, and red-team loops exist in advanced material, but learners do not yet have a beginner exercise for finding false passes and false fails in the benchmark or evaluator itself.
+- **Decision:** Add a dedicated measurement-attack unit covering shortcuts, paraphrases, irrelevant matches, missing coverage, leakage, judge bias, repeatability, and partial-progress false completion.
+- **Instead of:** Treating a benchmark score as the end of the evaluation or teaching benchmark attacks only as a security topic.
+- **Why:** Research engineers test whether a measurement supports a claim, and evaluation engineers test whether an evaluator catches the failures that matter. Both roles must be able to challenge the measurement before relying on it.
+- **Implementation:** Each attack must produce a documented weakness, a negative control or regression case, and a claim boundary. The guide explicitly prohibits changing a benchmark merely to obtain a flattering score.
+- **Verification:** The learner runs one declared attack at a time and records whether the result changed for the intended reason.
+- **Costs if wrong:** Learners may confuse adversarial auditing with score gaming; the safety boundary and evidence template must remain next to the exercise.
+- **What this does not prove:** One discovered weakness does not invalidate every benchmark result; it identifies a repair, a narrower claim, or a need for another evidence layer.

@@ -4,6 +4,12 @@ This is the project-based route for learning evaluation engineering. An
 evaluation is a measurement designed to support a decision; it is not just a
 score or a test command.
 
+> 🧭 **New to research and evaluation?**
+>
+> Start with [Research & Evaluation Foundations](RESEARCH_EVALUATION_FOUNDATIONS.md).
+> It gives you the role map, first protocol, case set, benchmark-audit exercise,
+> interview tips, and evidence memo needed before this advanced route.
+
 ```mermaid
 flowchart LR
   A["1. Define the decision"] --> B["2. Measure uncertainty"]

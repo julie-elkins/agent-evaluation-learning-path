@@ -53,10 +53,34 @@ This path is for developers, technical enablement practitioners, evaluators, and
 who want to understand how to build an agent workflow, test its failure boundaries, and
 decide whether an evaluation supports a real decision.
 
-You need:
+### Complete beginner: start with research and evaluation foundations
+
+If you are new to both research and evaluation, begin with
+[Research & Evaluation Foundations](RESEARCH_EVALUATION_FOUNDATIONS.md). It explains how
+research engineers and evaluation engineers approach their work, then gives you a small
+question, protocol, case set, benchmark audit, evidence comparison, and interview memo
+before the advanced agent path.
+
+The foundations guide uses the same learner signals as the connected courses:
+
+- 📘 core ideas and vocabulary;
+- 🧪 learner practice;
+- 🎤 interview tips;
+- 🧨 measurement attacks that expose false confidence;
+- ⚠️ evidence limits; and
+- 🧭 handoffs to the next path.
+
+The benchmark-audit exercise is deliberately safe and bounded. It asks you to test a
+synthetic or public measurement for shortcuts, leakage, missing case families, judge bias,
+repeatability problems, and partial-progress false passes. It does not ask you to alter a
+benchmark to obtain a better score.
+
+For the foundations guide, you need only a browser and a willingness to write
+short notes. Markdown familiarity is helpful but not required. The later
+technical path needs:
 
 - a terminal;
-- basic Python and Markdown familiarity;
+- basic Python familiarity;
 - `uv`, the Python environment and package runner used by these projects; and
 - no API credentials for the required path.
 
@@ -113,9 +137,9 @@ and preparation resources. The hub points to the owning repositories; this
 learner portal stays a curated route with learner-facing actions and checkpoints
 instead of becoming a second copy of the trainer guidance.
 
-### New learner: the shortest route
+### New learner: the shortest technical route
 
-If you are new to AI systems, use this sequence:
+After the foundations guide, if you are also new to AI systems, use this sequence:
 
 1. Read Part 0's **Minimum path** and trace the synthetic request shown there.
 2. Open the [Claude Architect Lab learning path](https://github.com/julie-elkins/claude-architect-lab/blob/main/LEARNING-PATH.md),
