@@ -181,7 +181,6 @@ The format follows the
   imply that synthetic evidence is production approval.
 - **What this does not prove:** Completing the capstone does not certify a learner,
   validate a live provider, or authorize a production release.
-
 ## 10. Include a completed synthetic report
 
 - **Problem:** A report contract can still feel abstract to a learner who has
