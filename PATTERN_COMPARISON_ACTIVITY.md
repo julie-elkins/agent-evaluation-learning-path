@@ -77,6 +77,17 @@ verification independence, cost, latency, and failure recovery.
 Use `not_evaluated` when a required check was not performed. Do not convert a
 missing trace, unobserved recovery path, or unchecked final state into a pass.
 
+## Progress and completion boundary
+
+If the comparison uses a partial-credit score, record it separately from task
+completion. Partial credit is a fractional progress signal; completion requires
+the declared terminal-state evidence. If the score is also used to select or
+train an agent, record that training or optimisation reward separately because
+it can favour incomplete attempts even when the checks themselves are valid.
+
+Declare the gating rule before reading results, report incomplete attempts, and
+do not infer reliable completion from a higher partial-credit average.
+
 ## Decision boundary
 
 Write the smallest conclusion the evidence supports:
